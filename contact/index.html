@@ -1,0 +1,117 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<title>contact</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary col-lg-12">
+	<div class="container-fluid">
+    	<a class="navbar-brand" href="index.html">
+			<img src="img/icon.jpg" alt="Navbar Icon" width="40" height="40" class="d-inline-block align-text-top">
+		</a>
+    	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    		<span class="navbar-toggler-icon"></span>
+    	</button>
+    	<div class="collapse navbar-collapse" id="navbarNav">
+      		<ul class="navbar-nav">
+        		<li class="nav-item">
+          			<a class="nav-link" href="../index.html">Homepage</a>
+        		</li>
+				<li class="nav-item">
+				    <a class="nav-link" href="../portfolio/index.html">Portfolio/Gallery</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="../resume/index.html">Resume/CV</a>
+				</li>
+				<li class="nav-item">
+				 	<a class="nav-link active" href="index.html">Contact</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="../updates/index.html">Updates</a>
+				</li>
+      		</ul>
+    	</div>
+  	</div>
+</nav>
+	
+<div class="container mt-5">
+	<h2 class="text-center">Contact Me</h2>
+    <p class="text-center">Hello, would you like to contact me directly, please fill in your contact information below, I will respond quickly within 24 hours on weekdays!</p>
+
+<form action="/action_page.php" class="was-validated">
+	<div class="mb-3 mt-3">
+    	<label for="uname" class="form-label">Nick Name:</label>
+    	<input type="text" class="form-control" id="name" placeholder="Enter your name" name="name" required>
+    	<div class="valid-feedback">Thank You!</div>
+    	<div class="invalid-feedback">Please fill out this field.</div>
+  	</div>
+<div class="mb-3">
+    <label for="pwd" class="form-label">Emaill Address </label>
+    <input type="password" class="form-control" id="em" placeholder="Enter Your Email" name="em" required>
+    <div class="valid-feedback">Thank You!</div>
+    <div class="invalid-feedback">Please fill out this field.</div>
+</div>
+<div class="form-check mb-3">
+    <input class="form-check-input" type="checkbox" id="myCheck" name="remember" required>
+    <label class="form-check-label" for="myCheck">Messages can be sent by email above</label>
+    <div class="valid-feedback">Thank You!</div>
+    <div class="invalid-feedback">If you don't want to, you can contact me directly. Have a nice day</div>
+</div>
+  	<button type="submit" class="btn btn-primary" data-bs-toggle="tooltip" title="Close to the END">Submit</button>
+</form>
+<script>
+var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+  return new bootstrap.Tooltip(tooltipTriggerEl)
+})
+</script>
+</div>
+<div class="map-container">
+    <div class="map">
+        <h2>Approximate Location</h2>
+        <p>If you want to communicate offline, find me in the school CCT library or near my address!</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d185069.8700998867!2d-79.96796830546874!3d43.54994659999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b43e2e9b60e57%3A0x56d33ced35c4aefd!2sCommunication%20Culture%20%26%20Technology%20Building!5e0!3m2!1szh-CN!2sca!4v1732730297114!5m2!1szh-CN!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2890.044305674066!2d-79.65025032377538!3d43.58479347110542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b46d4f458b1d5%3A0x2c02bdc33163e3c1!2s4030%20Parkside%20Village%20Dr%2C%20Mississauga%2C%20ON%20L5B%203M1!5e0!3m2!1szh-CN!2sca!4v1732729753369!5m2!1szh-CN!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</div>
+<footer class="py-5 bg-light col-lg-12">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md">
+                    <small class="d-block mb-3 text-muted">&copy; 2024 My Portfolio. All rights reserved.</small>
+                </div>
+                <div class="col-6 col-md">
+                    <h5>Mains</h5>
+                    <ul class="list-unstyled text-small">
+                        <li><a class="text-muted" href="../index.html"/>Homepage</a></li>
+                        <li><a class="text-muted" href="../portfolio/index.html">Portfolio</a></li>
+                        <li><a class="text-muted" href="../resume/index.html">Resume</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md">
+                    <h5>Resources</h5>
+                    <ul class="list-unstyled text-small">
+                        <li><a class="text-muted" href="https://getbootstrap.com/">Bootstrap</a></li>
+                        <li><a class="text-muted" href="https://github.com/">GitHub</a></li>
+                        <li><a class="text-muted" href="https://www.w3schools.com/">W3Schools</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md">
+                    <h5>About</h5>
+                    <ul class="list-unstyled text-small">
+                        <li><a class="text-muted" href="#">Term of use</a></li>
+                        <li><a class="text-muted" href="#">Conditions</a></li>
+                        <li><a class="text-muted" href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
