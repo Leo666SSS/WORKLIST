@@ -1,0 +1,144 @@
+@charset "utf-8";
+/* CSS Document */
+body {
+	font-family: Arial, sans-serif;
+    line-height: 2;
+	color: black;
+}
+
+.navbar-nav .nav-link {
+    font-weight: bold;
+}
+.navbar {
+    background-color: #007bff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.section-title {
+    font-size: 1.5rem!important;
+    color: dodgerblue;
+    margin-top: 2rem;
+    border-bottom: 2px solid dodgerblue;
+    padding-bottom: 0.5rem;
+}
+.contact-info {
+    margin-bottom: 1.5rem;
+}
+
+.contact-info p {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.contact-info a {
+	font-size: 1.2rem;
+    color: dodgerblue;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+    color: steelblue;
+}
+
+.modal-header {
+	background-color: dodgerblue;
+	color: white;
+}
+
+.profile-img {
+	width: 200px;
+	height: 150px;
+	border-radius: 20%;
+	border: 2px solid black;
+}
+h1 {
+	font-weight: bold;
+}
+.section-title {
+	font-size: 2rem;
+	color: steelblue;
+	margin-top: 2rem;
+	border-bottom: 2px solid steelblue;
+	padding-bottom: 0.5rem;
+}
+.PI {
+	font-size: 1.5rem;
+	font-weight: bold;
+}
+.contact-info p {
+	font-size: 1.5rem;
+	margin-bottom: 0.5rem;
+}
+.contact-info a {
+    color: lightskyblue;
+    text-decoration: none;
+}
+.contact-info a:hover {
+    text-decoration: underline;
+}
+#education, #experience, #skills {
+	background-color: white;
+	padding: 1.5rem;
+	border-radius: 5px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+	margin-bottom: 2rem;
+}
+#education, #experience, #skills p{
+	font-size: 1.2rem;
+}
+#education h5, #skills h5 {
+    color: cornflowerblue;
+    font-weight: bold;
+	font-size: 1.2rem;
+}
+#experience h5 {
+	color: yellowgreen !important;
+	font-weight: bold;
+	font-size: 1.2rem;
+}
+.skill li {
+	font-size: 1.2rem;
+}
+.dropdown-toggle {
+    background-color: cornflowerblue !important;
+    color: #ffffff;
+}
+.dropdown-menu a {
+    color: black;
+}
+.dropdown-menu a:hover {
+    background-color: steelblue !important;
+    color: #ffffff;
+}
+.modal-header {
+    background-color: steelblue;
+    color: #ffffff;
+}
+.modal-footer .btn {
+    background-color: cornflowerblue;
+    color: #ffffff;
+}
+.modal-footer .btn:hover {
+    background-color: steelblue;
+}
+footer a {
+    color: #ffd700;
+    text-decoration: none;
+}
+
+footer {
+    padding: 40px 0;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+.popover-header {
+    background-color: #007bff !important;
+    color: #ffffff !important;
+}
+
+.popover-body {
+    background-color: #f8f9fa !important;
+    color: #333 !important;
+}
